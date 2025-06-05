@@ -1,4 +1,4 @@
-# 📏 Mean Cumulative Precision (MCP) – A New Metric for LLM SEO
+#  Mean Cumulative Precision (MCP) – A New Metric for LLM SEO
 
 **Mean Cumulative Precision (MCP)** is an emerging metric used to measure **how frequently your content appears or is cited by large language models (LLMs)** like ChatGPT, Claude, and Perplexity — and how early in their responses it shows up.
 
